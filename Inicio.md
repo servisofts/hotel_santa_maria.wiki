@@ -3,13 +3,15 @@ Servisofts - Hotel Spa Santa María la antigua
 ![image](https://user-images.githubusercontent.com/7370358/208596402-5f200046-95ba-42dc-a8cf-e2d8ebe435de.png)
 
 ## Introducción
-Bienvenido al sistema de gestión de ventas de DarMotos
+Bienvenido al sistema de gestión hotelera Santa María la antigua.
 
 [hotelsantamaria.servisofts.com](https://hotelsantamaria.servisofts.com/)
 
-El sistema integrado DarMotos cuenta con innumerables opciones para facilitar la gestión de la empresa.
+El sistema integrado cuenta con innumerables opciones para facilitar la gestión del hotel.
 
 Este sistema es una herramienta indespensable para lograr un manejo eficiente de la información.
+
+Este sistema tipo App ayudará a gestionar y mercadear los clientes del hotel.
 
 ## Tecnologías Aplicadas
 
