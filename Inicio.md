@@ -1,4 +1,4 @@
-Servisofts -Hotel Spa SANTA MARIA LA ANTIGUA
+Servisofts - Hotel Spa Santa María la antigua
 
 ![image](https://user-images.githubusercontent.com/7370358/208596402-5f200046-95ba-42dc-a8cf-e2d8ebe435de.png)
 
