@@ -45,9 +45,9 @@ Se propone los siguientes módulos.
 
 * [Recepción](Recepción)
 * [Restaurante y bar](Restaurante)
-* Almacén
-* Cocina
-* Gestión de promociones 
-* Control de asistencia 
-* Contabilidad
+* [Almacen](Almacen)
+* [Cocina](Cocina)
+* [Promociones](Promociones)
+* [Asistencia](Asistencia)
+* [Contabilidad](Contabilidad)
 
