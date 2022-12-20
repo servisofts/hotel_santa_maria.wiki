@@ -5,7 +5,7 @@ Servisofts -Hotel Spa SANTA MARIA LA ANTIGUA
 ## Introducción
 Bienvenido al sistema de gestión de ventas de DarMotos
 
-[darmotos.com](https://darmotos.servisofts.com/)
+[hotelsantamaria.servisofts.com](https://hotelsantamaria.servisofts.com/)
 
 El sistema integrado DarMotos cuenta con innumerables opciones para facilitar la gestión de la empresa.
 
@@ -13,12 +13,12 @@ Este sistema es una herramienta indespensable para lograr un manejo eficiente de
 
 ## Tecnologías Aplicadas
 
-[Figma Framer](https://www.figma.com/)
-[Html 5](https://en.wikipedia.org/wiki/HTML5)
-[CSS 3](https://es.wikipedia.org/wiki/CSS)
-[React Native](https://reactnative.dev/)
-[Java](https://en.wikipedia.org/wiki/Java_(programming_language))
-[Docker](https://www.docker.com/)
+* [Figma Framer](https://www.figma.com/)
+* [Html 5](https://en.wikipedia.org/wiki/HTML5)
+* [CSS 3](https://es.wikipedia.org/wiki/CSS)
+* [React Native](https://reactnative.dev/)
+* [Java](https://en.wikipedia.org/wiki/Java_(programming_language))
+* [Docker](https://www.docker.com/)
 [Microservices](https://microservices.io/)
 [JavaScript](https://www.javascript.com/)
 [Postgres](https://www.postgresql.org/)
