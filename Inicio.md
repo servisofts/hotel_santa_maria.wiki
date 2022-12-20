@@ -44,7 +44,7 @@ Con la intención de simplificar el uso del presente documento, es necesario que
 Se propone los siguientes módulos.
 
 * [Recepción](Recepción)
-* [Restaurante](Restaurante y bar)
+* [Restaurante y bar](Restaurante)
 * Almacén
 * Cocina
 * Gestión de promociones 
