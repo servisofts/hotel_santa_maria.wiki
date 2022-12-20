@@ -30,13 +30,22 @@ Este sistema es una herramienta indespensable para lograr un manejo eficiente de
 Con la intención de simplificar el uso del presente documento, es necesario que usted lector, sepa de antemano que cada uno de los procesos que se realizan en el sistema tiene las siguientes opciones comúnes y de esta manera no tener que explicarlas en cada proceso.
 
 ## Tareas comúnes
-Listar.
-Ver como tabla.
-Exportar tabla a excel.
-Registrar.
-Editar.
-Eliminar.
+* Listar.
+* Ver como tabla.
+* Exportar tabla a excel.
+* Registrar.
+* Editar.
+* Eliminar.
 
 
 ## Módulos
-Los siguientes módulos fueron pactados bajo contrato
+Se propone los siguientes módulos.
+
+* Recepción 
+* Restaurante y bar
+* Almacén
+* Cocina
+* Gestión de promociones 
+* Control de asistencia 
+* Contabilidad
+
