@@ -5,10 +5,10 @@ La finalidad de la contabilidad es suministrar información en un momento dado d
 ![conta](https://user-images.githubusercontent.com/72888760/209406557-e1782ec6-576a-4ae7-b923-5616b2393a0b.jpg)
 
 # Módulos
-* Plan de cuentas
-* Centros de costos
-* Moneda
-* Asientos contables
-* Cierre mensual
-* Cierre anual
-* Reportes financieros
+* [Plan de cuentas](Plan de cuentas)
+* [Centros de costos](Centros de costos)
+* [Moneda](Moneda)
+* [Asientos contables](Asientos contables)
+* [Cierre mensual](Cierre mensual)
+* [Cierre anual](Cierre anual)
+* [Reportes financieros](Reportes financieros)
