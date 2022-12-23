@@ -3,3 +3,12 @@ La contabilidad es una disciplina técnica que a partir del procesamiento de dat
 La finalidad de la contabilidad es suministrar información en un momento dado de los resultados obtenidos durante un período de tiempo, que resulta de utilidad a la toma de decisiones, tanto para el control de la gestión pasada, como para las estimaciones de los resultados futuros, dotando tales decisiones de racionalidad y eficiencia.
 
 ![conta](https://user-images.githubusercontent.com/72888760/209406557-e1782ec6-576a-4ae7-b923-5616b2393a0b.jpg)
+
+# Módulos
+* Plan de cuentas
+* Centros de costos
+* Moneda
+* Asientos contables
+* Cierre mensual
+* Cierre anual
+* Reportes financieros
