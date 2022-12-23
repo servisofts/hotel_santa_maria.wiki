@@ -2,7 +2,7 @@
 El software para la recepción es una tecnología utilizada por establecimientos del sector hotelero, como hoteles, hostales, moteles, alquileres vacacionales y campings, para gestionar las tareas y los registros relacionados con las estancias de los huéspedes.
 
 ## **Para el cliente**
-¿Solicitar servicio de habitaciones? ¿Prolongar una estancia? ¿Reservar habitación? ¿Comunicarse con el hotel? ¿Saber dónde ir? ¿Qué ver? ¿Qué hacer?... Basta descargar la app en el smartphone para conseguirlo con un solo click. Una herramienta que mejora la experiencia de los huéspedes dentro y fuera del hotel.
+¿Reservar habitación? ¿Prolongar una estancia? ¿Comunicarse con el hotel? ¿Saber dónde ir? ¿Qué ver? ¿Qué hacer?... Basta descargar la app en el smartphone para conseguirlo con un solo click. Una herramienta que mejora la experiencia de los huéspedes dentro y fuera del hotel.
 
 ![ee5095944aede19f70f1a24485315f95](https://user-images.githubusercontent.com/72888760/209398811-f815626f-86f2-4573-a6a5-fa985d60fd16.gif)
 
