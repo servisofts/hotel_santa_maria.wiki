@@ -1,3 +1,5 @@
+La recepción de un hotel es el lugar de mayor contacto con el huésped, desde su ingreso, durante su estancia y su salida; es el centro de información de la empresa, donde se generan o dirigen los aspectos necesarios para que el huésped se sienta como en su casa, es como una "torre de control", que administra la información, hacia todos los departamentos involucrados en el servicio.
+
 # **¿Qué es una software para la recepción en hoteles?**
 El software para la recepción es una tecnología utilizada por establecimientos del sector hotelero, como hoteles, hostales, moteles, alquileres vacacionales y campings, para gestionar las tareas y los registros relacionados con las estancias de los huéspedes.
 
