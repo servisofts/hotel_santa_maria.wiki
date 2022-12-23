@@ -11,11 +11,11 @@ La finalidad de la contabilidad es suministrar información en un momento dado d
 * **Auxiliar contable:** genera asientos contables manuales.
 
 # Módulos
-### [Plan de cuentas](Plan-de-cuentas)
-### [Centros de costos](Centros-de-costos)
-### [Moneda](Moneda)
-### [Asientos contables](Asientos-contables)
-### [Cierre mensual](Cierre-mensual)
-### [Cierre anual](Cierre-anual)
-### [Reportes financieros](Reportes-financieros)
+* ### [Plan de cuentas](Plan-de-cuentas)
+* ### [Centros de costos](Centros-de-costos)
+* ### [Moneda](Moneda)
+* ### [Asientos contables](Asientos-contables)
+* ### [Cierre mensual](Cierre-mensual)
+* ### [Cierre anual](Cierre-anual)
+* ### [Reportes financieros](Reportes-financieros)
 
