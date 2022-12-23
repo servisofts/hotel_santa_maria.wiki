@@ -1,0 +1,1 @@
+El **Contador** puede crear diferentes monedas, con sus respectivos tipos de cambios.
