@@ -2,4 +2,5 @@
 
 El módulo de almacenes nos permite saber en tiempo real el estado de nuestros almacenes.
 
-Que es un almacén? El almacén es un lugar especialmente estructurado y planificado para custodiar, proteger y controlar los bienes de activo fijo o variable de la empresa, antes de ser requeridos para la administración, la producción o la venta de artículos o mercancías.
+**## ¿Qué es un almacén? **
+El almacén es un lugar especialmente estructurado y planificado para custodiar, proteger y controlar los bienes de activo fijo o variable de la empresa, antes de ser requeridos para la administración, la producción o la venta de artículos o mercancías.
