@@ -3,7 +3,7 @@ métodos para mostrar lo que la empresa vende incluyendo actividades como métod
 
 Lo más importante a la hora de promocionar y ofertar un producto o servicio es captar la atención de clientes sorprendiéndoles mediante ofertas atractivas al mismo tiempo que se genera un beneficio tanto económico como a nivel de imagen de la empresa.
 
-Tipos de ofertas:
+**Tipos de ofertas**
 * Ofertas atractivas basadas en descuentos o regalos
 * Ofertas y promociones temáticas
 * Ofertas y promociones paquetizadas
