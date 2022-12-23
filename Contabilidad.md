@@ -4,6 +4,11 @@ La finalidad de la contabilidad es suministrar información en un momento dado d
 
 ![conta](https://user-images.githubusercontent.com/72888760/209406557-e1782ec6-576a-4ae7-b923-5616b2393a0b.jpg)
 
+# Tipos de usuarios
+* **Administrador:** Usuario que gestiona toda la aplicación.
+* **Contador:** Puede gestionar toda la app y ver todos los reportes financieros.
+* **Auxiliar contable:** genera asientos contables manuales.
+
 # Módulos
 * [Plan de cuentas](Plan-de-cuentas)
 * [Centros de costos](Centros-de-costos)
