@@ -1,1 +1,1 @@
-Asistencia
+Consiste  en registrar la asistencia, la entrada y la salida, del trabajador.
