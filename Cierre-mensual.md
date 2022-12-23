@@ -1,0 +1,1 @@
+El **Contador** tendrá el permiso de realizar en cierre mensual que consiste en la recogida y registro de todas las operaciones que ha realizado la compañía durante el ejercicio contable de un mes. De esta manera, conseguimos una idea fiable de los resultados de este periodo de tiempo.
