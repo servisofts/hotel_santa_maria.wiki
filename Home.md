@@ -45,7 +45,7 @@ Se propone los siguientes módulos.
 
 * [Recepción](Recepción)
 * [Restaurante y bar](Restaurante)
-* [Almacen](Almacen)
+* [Almacén](Almacén)
 * [Cocina](Cocina)
 * [Promociones](Promociones)
 * [Asistencia](Asistencia)
