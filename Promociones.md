@@ -1,1 +1,2 @@
-Promociones
+Las promociones se refiere a las actividades que comunican los méritos del productos o servicio y persuade a los clientes meta a comprarlo, son las metas y
+métodos para mostrar lo que la empresa vende incluyendo actividades como métodos de publicidad adecuados, ventas personales, promoción de ventas.
