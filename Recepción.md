@@ -9,4 +9,6 @@ Ayuda al establecimiento a vender servicios, ofrecer información detallada, fid
 
 Como estas plataformas están basadas en la nube, el personal puede acceder a ellas desde cualquier lugar con conexión a Internet. El mantenimiento y las actualizaciones pueden realizarse a distancia, lo que significa menos tiempo de inactividad, menos interrupciones y actualizaciones más frecuentes.
 
+Con el fin de responder a las peticiones del Room Service de una manera eficaz, la recepción del hotel atiende, mediante un panel de control web, las solicitudes efectuadas a través del móvil y envía notificaciones a los terminales de los huéspedes.
+
 ![recepcion](https://user-images.githubusercontent.com/72888760/209397402-359acdfc-bf08-4f3e-ad9d-6b5727fb0147.png)
