@@ -1,0 +1,1 @@
+El **Contador** tendrá el permiso de realizar cierre anual contable que es el procedimiento en contabilidad financiera mediante el cual cierras o cancelas las cuentas de resultados (ingresos, gastos, costos de venta y de producción), con el fin de llevar sus cifras a las respectivas cuentas de balance (activo, pasivo y patrimonio).
