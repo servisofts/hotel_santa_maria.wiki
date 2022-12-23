@@ -1,1 +1,1 @@
-Welcome to the hotel_santa_maria wiki!
+Con el fin de responder a las peticiones del Room Service de una manera eficaz, la recepción del hotel atiende, mediante un panel de control web, las solicitudes efectuadas a través del móvil y envía notificaciones a los terminales de los huéspedes.
